@@ -18,7 +18,7 @@ Lets also suppose out dataset provide us information about their peak, color, fe
 
 our dataset has 4 columns and the target column, it means that our hypothesis shall look like this:
 
-<*,*,*,*> -> [target]
+<+,+,+,+> -> [target]
 <0,0,0,0> -> [target]
 
 This means that the length of the hypothesis is equal to the number of attributes the data posses.
