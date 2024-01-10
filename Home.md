@@ -2,7 +2,7 @@ Welcome to the My-own-learning-Algorithm wiki!
 
 Here you will be abble to learn what is the background of this algorithm.
 
-# Binary Version Space Akgorithm (BVSA)
+# Binary Version Space Algorithm (BVSA)
 
 The BVSA algorithm is based on two branches from symbolic paradigm:
 
@@ -20,4 +20,4 @@ This kind of algorithms are quite esay to understand, but is also common that th
 
 On the other hand, OCAT algorithms parse data into a binary space, and then, they takes the most important properties from that space and create rules which describes the positive examples from the data.
 
-In order to solve version space's issue, and trying to reach a simpler method for create a concept that descrives our data, let's take the idea of Version Space branch, and then, let's use it on the binary space. And thats it! that is the main idea of this algorithm.
+In order to solve version space's issue, and trying to reach a simpler method for create a concept that describes our data, let's take the idea of Version Space branch, and then, let's use it on the binary space. And that's it! that is the main idea of this algorithm.
