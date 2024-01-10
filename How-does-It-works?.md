@@ -19,6 +19,7 @@ Lets also suppose out dataset provide us information about their peak, color, fe
 our dataset has 4 columns and the target column, it means that our hypothesis shall look like this:
 
 <+,+,+,+> -> [target]
+
 <0,0,0,0> -> [target]
 
 This means that the length of the hypothesis is equal to the number of attributes the data posses.
@@ -52,7 +53,9 @@ yes, yes, high, white
 when we parse this to binary space, the output is something like this with one hot method:
 
 x1, x2, x3_1, x3_2, x4_1, x4_2 -> swim
+
 1,  1,  1,    0,    1,    0
+
 1,  1,  0,    1,    0,    1
 
 Having this on mind, if the binary space is equivalent to the original one, and each value has his own column, then if we apply candidate elimination in order to get a hypothesis, there will be some important thing to notice. 
